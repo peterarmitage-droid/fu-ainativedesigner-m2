@@ -3,9 +3,142 @@
   "fileKey": "Ucr4KmhspuWCkgRyCMv2bp",
   "fileUrl": "https://www.figma.com/design/Ucr4KmhspuWCkgRyCMv2bp",
   "team": "Pete's Fired Up Space Team",
-  "collections": { "primitives": "VariableCollectionId:1:2", "semantic": "VariableCollectionId:1:3" },
-  "counts": { "primitives": 70, "semantic": 30, "textStyles": 9, "effectStyles": 2 },
-  "pages": {},
-  "components": {},
-  "completedSteps": ["file-created", "foundations"]
+  "collections": {
+    "primitives": "VariableCollectionId:1:2",
+    "semantic": "VariableCollectionId:1:3"
+  },
+  "counts": {
+    "primitives": 70,
+    "semantic": 30,
+    "textStyles": 9,
+    "effectStyles": 2
+  },
+  "pages": {
+    "Cover": "0:1",
+    "Foundations": "2:2",
+    "Actions": "2:3",
+    "Content": "2:4",
+    "Feedback": "2:5",
+    "Forms": "2:6",
+    "Layout": "2:7",
+    "_helpers": "2:8"
+  },
+  "components": {
+    "Heading": {
+      "id": "3:10",
+      "key": "50a2c7c6cf2bbb344a11bbdb556cf931c9c81152",
+      "variants": 4
+    },
+    "Text": {
+      "id": "3:47",
+      "key": "1dd9701e2af11ad53ab1e031719c55ddd69ca489",
+      "variants": 18
+    },
+    "Card": {
+      "id": "3:66",
+      "key": "1d24f0a3bb4e2e2c185f71b0e6b35c9cb078e561",
+      "variants": 6
+    },
+    "Image": {
+      "id": "3:85",
+      "key": "5c011bffc6af1f85c8fc726b65fea4dfec6cf279",
+      "variants": 6
+    },
+    "Button": {
+      "id": "4:74",
+      "key": "65ae8ff6571945c790dc872b09eb31997737537b",
+      "variants": 24
+    },
+    "Link": {
+      "id": "4:80",
+      "key": "590bda77c1e3eb6052a1e1aa3f87236aa7e07af9",
+      "variants": 2
+    },
+    "Chip": {
+      "id": "4:90",
+      "key": "92953f40488178830c63db90de00435f0dd8b5e8",
+      "variants": 4
+    },
+    "Badge": {
+      "id": "6:12",
+      "key": "aa151826c05d916d0f648dbab07ceea5a609dd87",
+      "variants": 5
+    },
+    "Alert": {
+      "id": "6:58",
+      "key": "6a9d34b9d6656bbbf831fdb3edb8f950e1c8bd14",
+      "variants": 5
+    },
+    "Toast": {
+      "id": "6:74",
+      "key": "d846c492a9772f9b220962c1005a7be4091a8750",
+      "variants": 3
+    },
+    "Skeleton": {
+      "id": "6:84",
+      "key": "ef7dc6e632bd5bff0929d6a206694b3d0bd77096",
+      "variants": 3
+    },
+    "Dialog": {
+      "id": "6:92",
+      "key": "36932d11858e7553f8c0a3b0ca5f5425788535b4",
+      "variants": 1
+    },
+    "_DialogActions": {
+      "id": "6:85",
+      "key": "2f8abbe8e12a3986c5540436a0c865b702a22226",
+      "variants": 1
+    },
+    "TextField": {
+      "id": "7:46",
+      "key": "6d09513847ef87bc0ce1c1aaf3316111d203a362",
+      "variants": 8
+    },
+    "Select": {
+      "id": "7:73",
+      "key": "14e2fb812ee121d01c529dcd86117d2daaa8d8ea",
+      "variants": 4
+    },
+    "Switch": {
+      "id": "7:98",
+      "key": "e2f56d976b04116e07c01bc0b04cac33b64f7498",
+      "variants": 4
+    },
+    "Tabs": {
+      "id": "7:104",
+      "key": "daf9a6df9009198a02f84ce0a7265340bb01816c",
+      "variants": 1
+    },
+    "_Tab": {
+      "id": "7:103",
+      "key": "b32856fe5b2d7cc416f0fa7d6fe159edd3b319e5",
+      "variants": 2
+    },
+    "_Slot": {
+      "id": "2:9",
+      "key": "abb1d998cdc9826ccc8bd65b8e2651c0d86ddb79",
+      "variants": 1
+    }
+  },
+  "completedSteps": [
+    "file-created",
+    "foundations",
+    "components",
+    "layout-page",
+    "cover",
+    "manifest-exported",
+    "parity-pass"
+  ],
+  "layoutFrames": {
+    "Stack": "9:6",
+    "Cluster": "9:17",
+    "Split": "9:36",
+    "Grid": "9:45",
+    "Page": "9:62"
+  },
+  "coverFrame": "8:4",
+  "pending": [
+    "Foundations page specimen (optional)",
+    "Pete: publish to Figma Community"
+  ]
 }
