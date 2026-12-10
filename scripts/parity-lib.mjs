@@ -37,7 +37,9 @@ const unquote = (v) => String(v).trim().replace(/^['"`]|['"`]$/g, '');
 
 /**
  * Turns one code prop into what Figma can express, or explains why it can't.
- * enum -> VARIANT, boolean -> VARIANT (true/false) or BOOLEAN, string -> TEXT.
+ * enum -> VARIANT, boolean -> VARIANT (true/false) or BOOLEAN, string -> TEXT,
+ * ReactNode content slot -> TEXT or INSTANCE_SWAP (optional in Figma).
+ * Optional text and slot props may have a Figma-only visibility toggle named has<Prop>.
  */
 export function figmaShapeOf(name, prop) {
   const type = prop.type ?? {};
@@ -55,6 +57,7 @@ export function figmaShapeOf(name, prop) {
   }
   if (type.name === 'boolean') return { kind: 'boolean', default: def === undefined ? 'false' : unquote(def) };
   if (type.name === 'string') return { kind: 'text', optional: !prop.required };
+  if (type.name === 'ReactNode') return { kind: 'slot', optional: !prop.required };
   return { skip: `type ${raw || type.name}: content slot or data, not a Figma property` };
 }
 
@@ -92,6 +95,7 @@ export function compare(spec, figmaManifest) {
     for (const [prop, shape] of Object.entries(expected.properties)) {
       const fp = figProps[prop];
       if (!fp) {
+        if (shape.kind === 'slot') continue; // a slot may be filled by editing the instance's layers
         add(name, prop, 'property exists', false, 'missing in Figma');
         continue;
       }
@@ -114,24 +118,26 @@ export function compare(spec, figmaManifest) {
       } else if (shape.kind === 'text') {
         const ok = fp.type === 'TEXT';
         add(name, prop, 'type TEXT', ok, ok ? '' : `Figma has ${fp.type}`);
+      } else if (shape.kind === 'slot') {
+        const ok = fp.type === 'TEXT' || fp.type === 'INSTANCE_SWAP';
+        add(name, prop, 'content slot as TEXT or INSTANCE_SWAP', ok, ok ? '' : `Figma has ${fp.type}`);
       }
     }
     // Figma-only visibility toggles for optional text: has<Prop> (e.g. hasHint), BOOLEAN or true/false VARIANT.
     const toggles = new Set(
       Object.entries(expected.properties)
-        .filter(([, s]) => s.kind === 'text' && s.optional)
+        .filter(([, s]) => (s.kind === 'text' || s.kind === 'slot') && s.optional)
         .map(([p]) => `has${p[0].toUpperCase()}${p.slice(1)}`),
     );
     for (const prop of Object.keys(figProps)) {
       if (toggles.has(prop)) continue;
-      // A content slot named children may appear in Figma as its text content.
-      if (prop === 'children' && 'children' in expected.notExpressible && figProps[prop].type === 'TEXT') continue;
       if (!(prop in expected.properties)) {
         add(name, prop, 'property exists in code', false, 'extra in Figma (not in code, or not expressible)');
       }
     }
   }
   for (const name of Object.keys(figma)) {
+    if (name.startsWith('_') || name.startsWith('.')) continue; // private Figma helpers (not published)
     if (!(name in spec)) add(name, '—', 'component exists in code', false, 'extra in Figma');
   }
   return rows;

@@ -17,12 +17,17 @@
         "title": {
           "kind": "text",
           "optional": true
+        },
+        "children": {
+          "kind": "slot",
+          "optional": false
+        },
+        "action": {
+          "kind": "slot",
+          "optional": true
         }
       },
-      "notExpressible": {
-        "children": "type ReactNode: content slot or data, not a Figma property",
-        "action": "type ReactNode: content slot or data, not a Figma property"
-      }
+      "notExpressible": {}
     },
     "Badge": {
       "description": "A small, non-interactive status label, e.g. \"Available now\" or \"E-book\".",
@@ -75,16 +80,13 @@
           "kind": "boolean",
           "default": "false"
         },
-        "fullWidth": {
-          "kind": "boolean",
-          "default": "false"
-        },
         "children": {
           "kind": "text",
           "optional": false
         }
       },
       "notExpressible": {
+        "fullWidth": "marked \"Code only\" in its description",
         "type": "marked \"Code only\" in its description",
         "onClick": "event handler: behavior, not expressible in Figma"
       }
@@ -108,11 +110,13 @@
             "lg"
           ],
           "default": "md"
+        },
+        "children": {
+          "kind": "slot",
+          "optional": false
         }
       },
-      "notExpressible": {
-        "children": "type ReactNode: content slot or data, not a Figma property"
-      }
+      "notExpressible": {}
     },
     "Chip": {
       "description": "A compact, tappable label. Suggestion chips start an action; filter chips toggle a filter.",
@@ -149,11 +153,14 @@
         "children": {
           "kind": "text",
           "optional": false
+        },
+        "actions": {
+          "kind": "slot",
+          "optional": false
         }
       },
       "notExpressible": {
         "open": "marked \"Code only\" in its description",
-        "actions": "type ReactNode: content slot or data, not a Figma property",
         "onClose": "event handler: behavior, not expressible in Figma"
       }
     },
@@ -327,12 +334,15 @@
             "semibold"
           ],
           "default": "regular"
+        },
+        "children": {
+          "kind": "slot",
+          "optional": false
         }
       },
       "notExpressible": {
         "maxLines": "type number: content slot or data, not a Figma property",
-        "as": "marked \"Code only\" in its description",
-        "children": "type ReactNode: content slot or data, not a Figma property"
+        "as": "marked \"Code only\" in its description"
       }
     },
     "TextField": {
@@ -388,11 +398,13 @@
         "children": {
           "kind": "text",
           "optional": false
+        },
+        "action": {
+          "kind": "slot",
+          "optional": true
         }
       },
-      "notExpressible": {
-        "action": "type ReactNode: content slot or data, not a Figma property"
-      }
+      "notExpressible": {}
     }
   }
 }

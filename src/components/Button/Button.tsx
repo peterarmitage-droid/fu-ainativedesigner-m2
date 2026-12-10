@@ -11,7 +11,7 @@ export interface ButtonProps {
   disabled?: boolean;
   /** Shows a spinner, sets aria-busy and blocks clicks. The label stays visible. */
   loading?: boolean;
-  /** Stretches the button to the width of its container. */
+  /** Code only: stretches the button to the width of its container. In Figma, set the instance width to Fill container. */
   fullWidth?: boolean;
   /** Code only: native button type. HTML semantics with no visual difference. */
   type?: 'button' | 'submit' | 'reset';

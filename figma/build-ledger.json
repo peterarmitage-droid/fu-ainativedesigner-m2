@@ -1,0 +1,11 @@
+{
+  "runId": "pds-2026-12-10",
+  "fileKey": "Ucr4KmhspuWCkgRyCMv2bp",
+  "fileUrl": "https://www.figma.com/design/Ucr4KmhspuWCkgRyCMv2bp",
+  "team": "Pete's Fired Up Space Team",
+  "collections": { "primitives": "VariableCollectionId:1:2", "semantic": "VariableCollectionId:1:3" },
+  "counts": { "primitives": 70, "semantic": 30, "textStyles": 9, "effectStyles": 2 },
+  "pages": {},
+  "components": {},
+  "completedSteps": ["file-created", "foundations"]
+}
