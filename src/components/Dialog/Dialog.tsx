@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, type ReactNode } from 'react';
 import styles from './Dialog.module.css';
 
 export interface DialogProps {
-  /** Whether the dialog is open. */
+  /** Code only: whether the dialog is open. In Figma, the component shows the open dialog. */
   open: boolean;
   /** Short title, announced when the dialog opens. */
   title: string;

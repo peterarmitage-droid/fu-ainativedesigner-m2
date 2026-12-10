@@ -13,7 +13,7 @@ export interface ButtonProps {
   loading?: boolean;
   /** Stretches the button to the width of its container. */
   fullWidth?: boolean;
-  /** Native button type. */
+  /** Code only: native button type. HTML semantics with no visual difference. */
   type?: 'button' | 'submit' | 'reset';
   /** Button label. Text only: icons and spinners are handled by the component. */
   children: string;

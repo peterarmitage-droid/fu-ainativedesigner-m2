@@ -11,13 +11,13 @@ export interface TextFieldProps {
   error?: string;
   /** Current value (controlled). */
   value?: string;
-  /** Example text shown when empty. Never the only instruction. */
+  /** Code only: example text shown when empty. Never the only instruction. In Figma, show it as the value in subtle text. */
   placeholder?: string;
   /** Prevents editing. */
   disabled?: boolean;
   /** Field height. */
   size?: 'sm' | 'md';
-  /** Input type. */
+  /** Code only: input type. No visual difference. */
   type?: 'text' | 'email' | 'search';
   /** Called with the new value. */
   onChange?: (value: string) => void;

@@ -3,7 +3,7 @@ import { cx } from '../../utils/cx';
 import styles from './Link.module.css';
 
 export interface LinkProps {
-  /** Destination URL. */
+  /** Code only: destination URL. In Figma, use a prototype connection. */
   href: string;
   /** inline: inside running text. standalone: on its own, e.g. "See all suggestions". */
   variant?: 'inline' | 'standalone';

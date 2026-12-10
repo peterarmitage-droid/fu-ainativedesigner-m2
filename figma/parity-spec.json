@@ -1,0 +1,398 @@
+{
+  "components": {
+    "Alert": {
+      "description": "Shows a message about the current view. Tone is always carried by text and an icon, never by color alone.",
+      "properties": {
+        "tone": {
+          "kind": "variant",
+          "values": [
+            "info",
+            "success",
+            "warning",
+            "danger",
+            "neutral"
+          ],
+          "default": "info"
+        },
+        "title": {
+          "kind": "text",
+          "optional": true
+        }
+      },
+      "notExpressible": {
+        "children": "type ReactNode: content slot or data, not a Figma property",
+        "action": "type ReactNode: content slot or data, not a Figma property"
+      }
+    },
+    "Badge": {
+      "description": "A small, non-interactive status label, e.g. \"Available now\" or \"E-book\".",
+      "properties": {
+        "tone": {
+          "kind": "variant",
+          "values": [
+            "neutral",
+            "info",
+            "success",
+            "warning",
+            "danger"
+          ],
+          "default": "neutral"
+        },
+        "children": {
+          "kind": "text",
+          "optional": false
+        }
+      },
+      "notExpressible": {}
+    },
+    "Button": {
+      "description": "Triggers an action. For navigation, use Link instead.",
+      "properties": {
+        "variant": {
+          "kind": "variant",
+          "values": [
+            "primary",
+            "secondary",
+            "ghost",
+            "danger"
+          ],
+          "default": "primary"
+        },
+        "size": {
+          "kind": "variant",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md"
+        },
+        "disabled": {
+          "kind": "boolean",
+          "default": "false"
+        },
+        "loading": {
+          "kind": "boolean",
+          "default": "false"
+        },
+        "fullWidth": {
+          "kind": "boolean",
+          "default": "false"
+        },
+        "children": {
+          "kind": "text",
+          "optional": false
+        }
+      },
+      "notExpressible": {
+        "type": "marked \"Code only\" in its description",
+        "onClick": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Card": {
+      "description": "A container that groups related content. Holds no behavior of its own.",
+      "properties": {
+        "variant": {
+          "kind": "variant",
+          "values": [
+            "outlined",
+            "elevated"
+          ],
+          "default": "outlined"
+        },
+        "padding": {
+          "kind": "variant",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md"
+        }
+      },
+      "notExpressible": {
+        "children": "type ReactNode: content slot or data, not a Figma property"
+      }
+    },
+    "Chip": {
+      "description": "A compact, tappable label. Suggestion chips start an action; filter chips toggle a filter.",
+      "properties": {
+        "variant": {
+          "kind": "variant",
+          "values": [
+            "suggestion",
+            "filter"
+          ],
+          "default": "suggestion"
+        },
+        "selected": {
+          "kind": "boolean",
+          "default": "false"
+        },
+        "children": {
+          "kind": "text",
+          "optional": false
+        }
+      },
+      "notExpressible": {
+        "onClick": "event handler: behavior, not expressible in Figma",
+        "onRemove": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Dialog": {
+      "description": "A modal confirmation. Traps focus, closes on Escape and returns focus to where it was.",
+      "properties": {
+        "title": {
+          "kind": "text",
+          "optional": false
+        },
+        "children": {
+          "kind": "text",
+          "optional": false
+        }
+      },
+      "notExpressible": {
+        "open": "marked \"Code only\" in its description",
+        "actions": "type ReactNode: content slot or data, not a Figma property",
+        "onClose": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Heading": {
+      "description": "A section heading. The level carries meaning for screen readers, so choose it by structure, not by size.",
+      "properties": {
+        "level": {
+          "kind": "variant",
+          "values": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "default": "2"
+        },
+        "children": {
+          "kind": "text",
+          "optional": false
+        }
+      },
+      "notExpressible": {}
+    },
+    "Image": {
+      "description": "Shows an image at a fixed aspect ratio, so layouts don't jump while it loads.",
+      "properties": {
+        "ratio": {
+          "kind": "variant",
+          "values": [
+            "1:1",
+            "3:4",
+            "16:9"
+          ],
+          "default": "3:4"
+        },
+        "rounded": {
+          "kind": "boolean",
+          "default": "true"
+        }
+      },
+      "notExpressible": {
+        "src": "marked \"Code only\" in its description",
+        "alt": "marked \"Code only\" in its description"
+      }
+    },
+    "Link": {
+      "description": "Navigates somewhere. For actions that change something, use Button instead.",
+      "properties": {
+        "variant": {
+          "kind": "variant",
+          "values": [
+            "inline",
+            "standalone"
+          ],
+          "default": "inline"
+        },
+        "children": {
+          "kind": "text",
+          "optional": false
+        }
+      },
+      "notExpressible": {
+        "href": "marked \"Code only\" in its description",
+        "onClick": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Select": {
+      "description": "Picks one value from a short list. Uses the native select, so keyboard and screen reader behavior come from the browser.",
+      "properties": {
+        "label": {
+          "kind": "text",
+          "optional": false
+        },
+        "value": {
+          "kind": "text",
+          "optional": true
+        },
+        "hint": {
+          "kind": "text",
+          "optional": true
+        },
+        "error": {
+          "kind": "text",
+          "optional": true
+        },
+        "disabled": {
+          "kind": "boolean",
+          "default": "false"
+        }
+      },
+      "notExpressible": {
+        "options": "type SelectOption[]: content slot or data, not a Figma property",
+        "onChange": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Skeleton": {
+      "description": "A placeholder in the shape of content that is still loading. Hidden from screen readers: pair it with a status line that says what is happening.",
+      "properties": {
+        "shape": {
+          "kind": "variant",
+          "values": [
+            "text",
+            "card",
+            "circle"
+          ],
+          "default": "text"
+        }
+      },
+      "notExpressible": {
+        "lines": "type number: content slot or data, not a Figma property"
+      }
+    },
+    "Switch": {
+      "description": "Turns a setting on or off immediately. For choices that need a save step, use a checkbox in a form instead.",
+      "properties": {
+        "label": {
+          "kind": "text",
+          "optional": false
+        },
+        "checked": {
+          "kind": "boolean",
+          "default": "false"
+        },
+        "disabled": {
+          "kind": "boolean",
+          "default": "false"
+        },
+        "description": {
+          "kind": "text",
+          "optional": true
+        }
+      },
+      "notExpressible": {
+        "onChange": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Tabs": {
+      "description": "Switches between related views on the same page. Arrow keys move between tabs.",
+      "properties": {},
+      "notExpressible": {
+        "items": "type TabItem[]: content slot or data, not a Figma property",
+        "value": "marked \"Code only\" in its description",
+        "onChange": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Text": {
+      "description": "Body text. Use Heading for headings.",
+      "properties": {
+        "size": {
+          "kind": "variant",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md"
+        },
+        "tone": {
+          "kind": "variant",
+          "values": [
+            "default",
+            "subtle"
+          ],
+          "default": "default"
+        },
+        "weight": {
+          "kind": "variant",
+          "values": [
+            "regular",
+            "medium",
+            "semibold"
+          ],
+          "default": "regular"
+        }
+      },
+      "notExpressible": {
+        "maxLines": "type number: content slot or data, not a Figma property",
+        "as": "marked \"Code only\" in its description",
+        "children": "type ReactNode: content slot or data, not a Figma property"
+      }
+    },
+    "TextField": {
+      "description": "A single-line text input with a visible label, optional hint and error message.",
+      "properties": {
+        "label": {
+          "kind": "text",
+          "optional": false
+        },
+        "hint": {
+          "kind": "text",
+          "optional": true
+        },
+        "error": {
+          "kind": "text",
+          "optional": true
+        },
+        "value": {
+          "kind": "text",
+          "optional": true
+        },
+        "disabled": {
+          "kind": "boolean",
+          "default": "false"
+        },
+        "size": {
+          "kind": "variant",
+          "values": [
+            "sm",
+            "md"
+          ],
+          "default": "md"
+        }
+      },
+      "notExpressible": {
+        "placeholder": "marked \"Code only\" in its description",
+        "type": "marked \"Code only\" in its description",
+        "onChange": "event handler: behavior, not expressible in Figma"
+      }
+    },
+    "Toast": {
+      "description": "A brief confirmation after an action, e.g. \"Reserved. Undo\". Announced politely to screen readers. Positioning and timing are the page's job.",
+      "properties": {
+        "tone": {
+          "kind": "variant",
+          "values": [
+            "neutral",
+            "success",
+            "danger"
+          ],
+          "default": "neutral"
+        },
+        "children": {
+          "kind": "text",
+          "optional": false
+        }
+      },
+      "notExpressible": {
+        "action": "type ReactNode: content slot or data, not a Figma property"
+      }
+    }
+  }
+}

@@ -3,9 +3,9 @@ import { cx } from '../../utils/cx';
 import styles from './Image.module.css';
 
 export interface ImageProps {
-  /** Image URL. If missing or broken, a neutral placeholder shows instead. */
+  /** Code only: image URL. In Figma, place the image as a fill. If missing or broken, a neutral placeholder shows instead. */
   src?: string;
-  /** Text alternative. Describe what matters; use "" only for purely decorative images. */
+  /** Code only: text alternative for screen readers. Write it in a Figma annotation. Describe what matters; use "" only for purely decorative images. */
   alt: string;
   /** Aspect ratio. 3:4 fits book covers. */
   ratio?: '1:1' | '3:4' | '16:9';

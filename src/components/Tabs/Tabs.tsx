@@ -10,7 +10,7 @@ export interface TabItem {
 export interface TabsProps {
   /** The tabs, in order. Two to five. */
   items: TabItem[];
-  /** The selected tab's value (controlled). */
+  /** Code only: the selected tab's value (controlled). In Figma, style the selected tab in the instance. */
   value: string;
   /** Called with the newly selected value. */
   onChange?: (value: string) => void;

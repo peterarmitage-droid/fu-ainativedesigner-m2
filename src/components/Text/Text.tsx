@@ -11,7 +11,7 @@ export interface TextProps {
   weight?: 'regular' | 'medium' | 'semibold';
   /** Truncates after this many lines with an ellipsis. Leave empty to show everything. */
   maxLines?: number;
-  /** span for inline use; p for a paragraph. */
+  /** Code only: span for inline use, p for a paragraph. HTML semantics with no visual difference. */
   as?: 'p' | 'span';
   /** The text. May include inline Links. */
   children: ReactNode;
