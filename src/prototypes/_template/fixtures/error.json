@@ -1,0 +1,6 @@
+{
+  "state": "error",
+  "evidence": { "level": "none", "basis": "borrowing_history", "records_used": 0 },
+  "results": [],
+  "error": { "kind": "timeout", "retryable": true }
+}

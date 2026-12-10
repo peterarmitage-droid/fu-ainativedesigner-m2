@@ -1,0 +1,27 @@
+{
+  "state": "high_confidence",
+  "evidence": { "level": "strong", "basis": "borrowing_history", "records_used": 7 },
+  "results": [
+    {
+      "id": "r1",
+      "title": "Der Schwarm",
+      "author": "Frank Schätzing",
+      "reason": "You borrowed four ocean thrillers this year and finished all of them within two weeks.",
+      "available_at": "Stadtbibliothek Pankow"
+    },
+    {
+      "id": "r2",
+      "title": "Die Vermessung der Welt",
+      "author": "Daniel Kehlmann",
+      "reason": "Like the historical novels you rated highly, it follows real explorers with a dry sense of humor.",
+      "available_at": "Bezirkszentralbibliothek Friedrichshain"
+    },
+    {
+      "id": "r3",
+      "title": "Tschick",
+      "author": "Wolfgang Herrndorf",
+      "reason": "Short, fast and set in Berlin, like the last three books you returned early.",
+      "available_at": "Stadtbibliothek Pankow"
+    }
+  ]
+}

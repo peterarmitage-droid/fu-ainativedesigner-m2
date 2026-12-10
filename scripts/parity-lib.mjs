@@ -66,6 +66,7 @@ export function expectedFigmaSpec(codeComponents) {
   const spec = {};
   for (const [name, comp] of Object.entries(codeComponents)) {
     if (comp.id.startsWith('layout-')) continue; // layout primitives are named auto-layout frames, not components
+    if (!comp.id.startsWith('components-')) continue; // prototypes and anything else outside the design system
     const properties = {};
     const notExpressible = {};
     for (const [propName, prop] of Object.entries(comp.props)) {

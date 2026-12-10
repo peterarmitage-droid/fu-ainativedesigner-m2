@@ -1,0 +1,20 @@
+{
+  "state": "awaiting_approval",
+  "evidence": { "level": "strong", "basis": "borrowing_history", "records_used": 7 },
+  "results": [
+    {
+      "id": "r1",
+      "title": "Der Schwarm",
+      "author": "Frank Schätzing",
+      "reason": "You borrowed four ocean thrillers this year and finished all of them within two weeks.",
+      "available_at": "Stadtbibliothek Pankow"
+    }
+  ],
+  "proposed_action": {
+    "kind": "reserve",
+    "summary": "Reserve Der Schwarm for pick-up at Stadtbibliothek Pankow",
+    "result_id": "r1"
+  },
+  "reversible": true,
+  "expires_at": "2026-12-12T18:00:00+01:00"
+}
