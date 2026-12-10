@@ -21,7 +21,9 @@
     "Feedback": "2:5",
     "Forms": "2:6",
     "Layout": "2:7",
-    "_helpers": "2:8"
+    "_helpers": "2:8",
+    "Track B · Prototype": "12:2",
+    "Track B · Agent states": "14:2"
   },
   "components": {
     "Heading": {
@@ -127,7 +129,9 @@
     "layout-page",
     "cover",
     "manifest-exported",
-    "parity-pass"
+    "parity-pass",
+    "track-b-template",
+    "text-toast-wrap-fix"
   ],
   "layoutFrames": {
     "Stack": "9:6",
@@ -138,7 +142,37 @@
   },
   "coverFrame": "8:4",
   "pending": [
-    "Foundations page specimen (optional)",
-    "Pete: publish to Figma Community"
-  ]
+    "Pete: review and publish the file to Figma Community",
+    "Optional: Foundations specimen page"
+  ],
+  "trackB": {
+    "aiOutput": "12:258",
+    "recommendationCardGap": "12:3",
+    "actionPreviewGap": "14:3",
+    "note": "13:358",
+    "screens": {
+      "1 High confidence": "13:134",
+      "2 Low confidence": "13:191",
+      "3 No result": "13:220",
+      "4 Error": "13:246",
+      "5 Cold start": "13:262",
+      "6a Waiting 0 s": "13:300",
+      "6b Waiting 0.8 s": "13:303",
+      "6c Waiting 6 s": "13:322"
+    },
+    "agent": {
+      "A1 Awaiting approval": "14:24",
+      "A2 Acting": "14:49",
+      "A3 Completed": "14:64",
+      "A4 Needs input": "14:78",
+      "A5 Partial failure": "14:109",
+      "A6 Undone": "14:127"
+    },
+    "flows": [
+      "Task 1 → 1 High confidence",
+      "Task 2 → 5 Cold start",
+      "Task 3 → 6a Waiting 0 s",
+      "Agent → A1"
+    ]
+  }
 }

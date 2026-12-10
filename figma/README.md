@@ -17,6 +17,10 @@ The Playground Design System has a Figma library that mirrors the code. Code is 
 | Forms | TextField, Select, Switch, Tabs |
 | Layout | Stack, Cluster, Split, Grid, Page as named auto-layout frames |
 | _helpers | `_Slot` placeholder used by slots |
+| Track B · Prototype | Template for the Figma-only route: the local `AI output` component (six states), one frame per state, the waiting sequence as an After delay chain, three flow starting points (one per test task) and the ✅ 🟠 🔴 💡 note |
+| Track B · Agent states | Awaiting approval, acting, completed, needs input, partial failure, undone, connected as one flow |
+
+The Track B pages are not part of the design system. The manifest export skips them, and their local components (`AI output`, `GAP · …`) are not parity-checked.
 
 Every variable has a WEB code syntax (`var(--color-text-default)` and so on) that matches the CSS custom properties in `tokens/build`.
 

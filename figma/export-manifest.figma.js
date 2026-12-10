@@ -3,8 +3,10 @@
 // Playground Design System library, then save the returned JSON as
 // figma/figma-manifest.json and run: npm run build-storybook && npm run parity
 // It loads each page without switching to it, so one call covers the whole file.
+// Pages whose names start with "Track B" hold the prototype template, not the system: skipped.
 const components = {};
 for (const page of figma.root.children) {
+  if (page.name.startsWith('Track B')) continue;
   await page.loadAsync();
   for (const n of page.findAllWithCriteria({ types: ['COMPONENT_SET', 'COMPONENT'] })) {
     if (n.type === 'COMPONENT' && n.parent && n.parent.type === 'COMPONENT_SET') continue; // variants
