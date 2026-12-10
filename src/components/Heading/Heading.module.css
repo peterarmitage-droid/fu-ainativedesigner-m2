@@ -1,0 +1,23 @@
+.h1,
+.h2,
+.h3,
+.h4 {
+  margin: 0;
+  color: var(--color-text-default);
+}
+
+.h1 {
+  font: var(--typography-heading-1);
+}
+
+.h2 {
+  font: var(--typography-heading-2);
+}
+
+.h3 {
+  font: var(--typography-heading-3);
+}
+
+.h4 {
+  font: var(--typography-heading-4);
+}

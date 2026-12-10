@@ -1,0 +1,110 @@
+{
+  "color": {
+    "$type": "color",
+    "white": { "$value": "#ffffff" },
+    "black": { "$value": "#0b0d12" },
+    "gray": {
+      "50": { "$value": "#f6f7f9" },
+      "100": { "$value": "#eceef2" },
+      "200": { "$value": "#d9dde4" },
+      "300": { "$value": "#bcc2cc" },
+      "400": { "$value": "#8e96a3" },
+      "500": { "$value": "#6b7280" },
+      "600": { "$value": "#4f5663" },
+      "700": { "$value": "#3a404b" },
+      "800": { "$value": "#252a33" },
+      "900": { "$value": "#161a21" }
+    },
+    "blue": {
+      "50": { "$value": "#eef4ff" },
+      "100": { "$value": "#dbe6fe" },
+      "200": { "$value": "#b8cdfc" },
+      "300": { "$value": "#8aacf8" },
+      "400": { "$value": "#5b86f0" },
+      "500": { "$value": "#3a66e0" },
+      "600": { "$value": "#2a50c4" },
+      "700": { "$value": "#223f9c" },
+      "800": { "$value": "#1d3478" },
+      "900": { "$value": "#172957" }
+    },
+    "green": {
+      "50": { "$value": "#ecfbf1" },
+      "100": { "$value": "#d2f4de" },
+      "300": { "$value": "#7dd8a0" },
+      "600": { "$value": "#1d7a45" },
+      "700": { "$value": "#17603a" },
+      "900": { "$value": "#0f3a24" }
+    },
+    "amber": {
+      "50": { "$value": "#fff8e8" },
+      "100": { "$value": "#ffeec4" },
+      "300": { "$value": "#f8c75c" },
+      "600": { "$value": "#9a5b00" },
+      "700": { "$value": "#7a4800" },
+      "900": { "$value": "#4a2c00" }
+    },
+    "red": {
+      "50": { "$value": "#fff0f0" },
+      "100": { "$value": "#ffdcdc" },
+      "300": { "$value": "#f59b9b" },
+      "500": { "$value": "#d93636" },
+      "600": { "$value": "#b92828" },
+      "700": { "$value": "#962020" },
+      "900": { "$value": "#5c1414" }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "0": { "$value": "0px" },
+    "1": { "$value": "4px" },
+    "2": { "$value": "8px" },
+    "3": { "$value": "12px" },
+    "4": { "$value": "16px" },
+    "5": { "$value": "20px" },
+    "6": { "$value": "24px" },
+    "8": { "$value": "32px" },
+    "10": { "$value": "40px" },
+    "12": { "$value": "48px" }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": { "$value": "0px" },
+    "sm": { "$value": "4px" },
+    "md": { "$value": "8px" },
+    "lg": { "$value": "12px" },
+    "full": { "$value": "9999px" }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": { "$value": ["Inter", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"] }
+    },
+    "size": {
+      "$type": "dimension",
+      "xs": { "$value": "12px" },
+      "sm": { "$value": "14px" },
+      "md": { "$value": "16px" },
+      "lg": { "$value": "18px" },
+      "xl": { "$value": "20px" },
+      "2xl": { "$value": "24px" },
+      "3xl": { "$value": "30px" }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "medium": { "$value": 500 },
+      "semibold": { "$value": 600 },
+      "bold": { "$value": 700 }
+    },
+    "line-height": {
+      "$type": "number",
+      "tight": { "$value": 1.25 },
+      "normal": { "$value": 1.5 }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": { "$value": { "color": "#0b0d1214", "offsetX": "0px", "offsetY": "1px", "blur": "2px", "spread": "0px" } },
+    "md": { "$value": { "color": "#0b0d121f", "offsetX": "0px", "offsetY": "4px", "blur": "12px", "spread": "0px" } }
+  }
+}

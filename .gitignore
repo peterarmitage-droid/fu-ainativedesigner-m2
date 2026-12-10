@@ -1,0 +1,6 @@
+node_modules/
+storybook-static/
+test-site/
+tokens/build/
+*.log
+.DS_Store

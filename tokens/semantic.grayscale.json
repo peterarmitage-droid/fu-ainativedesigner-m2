@@ -1,0 +1,131 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "default": {
+        "$value": "{color.white}",
+        "$description": "Page and card surface"
+      },
+      "subtle": {
+        "$value": "{color.gray.50}",
+        "$description": "Secondary surface, e.g. panel footers"
+      },
+      "sunken": {
+        "$value": "{color.gray.100}",
+        "$description": "Inset areas and pressed states"
+      },
+      "inverse": {
+        "$value": "{color.gray.900}",
+        "$description": "Inverse surface, e.g. toasts"
+      },
+      "accent": {
+        "$value": "{color.gray.800}",
+        "$description": "Primary action fill"
+      },
+      "accent-hover": {
+        "$value": "{color.gray.900}",
+        "$description": "Primary action fill on hover"
+      },
+      "accent-subtle": {
+        "$value": "{color.gray.100}",
+        "$description": "Selected and highlighted surfaces"
+      },
+      "danger": {
+        "$value": "{color.gray.700}",
+        "$description": "Destructive action fill"
+      },
+      "danger-hover": {
+        "$value": "{color.gray.800}",
+        "$description": "Destructive action fill on hover"
+      },
+      "danger-subtle": {
+        "$value": "{color.gray.100}",
+        "$description": "Danger alert surface"
+      },
+      "success-subtle": {
+        "$value": "{color.gray.100}",
+        "$description": "Success alert surface"
+      },
+      "warning-subtle": {
+        "$value": "{color.gray.100}",
+        "$description": "Warning alert surface"
+      },
+      "info-subtle": {
+        "$value": "{color.gray.100}",
+        "$description": "Info alert surface"
+      },
+      "neutral-subtle": {
+        "$value": "{color.gray.100}",
+        "$description": "Neutral alert and badge surface"
+      },
+      "skeleton": {
+        "$value": "{color.gray.200}",
+        "$description": "Skeleton placeholder fill"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.gray.900}",
+        "$description": "Body text"
+      },
+      "subtle": {
+        "$value": "{color.gray.600}",
+        "$description": "Secondary text: hints, metadata"
+      },
+      "inverse": {
+        "$value": "{color.white}",
+        "$description": "Text on inverse surfaces"
+      },
+      "on-accent": {
+        "$value": "{color.white}",
+        "$description": "Text on accent and danger fills"
+      },
+      "accent": {
+        "$value": "{color.gray.800}",
+        "$description": "Links and accent text"
+      },
+      "danger": {
+        "$value": "{color.gray.800}",
+        "$description": "Error text"
+      },
+      "success": {
+        "$value": "{color.gray.800}",
+        "$description": "Success text"
+      },
+      "warning": {
+        "$value": "{color.gray.800}",
+        "$description": "Warning text"
+      },
+      "info": {
+        "$value": "{color.gray.800}",
+        "$description": "Info text"
+      },
+      "disabled": {
+        "$value": "{color.gray.400}",
+        "$description": "Disabled text"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.gray.200}",
+        "$description": "Default borders and dividers"
+      },
+      "strong": {
+        "$value": "{color.gray.500}",
+        "$description": "Input borders"
+      },
+      "accent": {
+        "$value": "{color.gray.700}",
+        "$description": "Selected borders"
+      },
+      "danger": {
+        "$value": "{color.gray.700}",
+        "$description": "Error borders"
+      },
+      "focus": {
+        "$value": "{color.gray.900}",
+        "$description": "Focus ring"
+      }
+    }
+  }
+}

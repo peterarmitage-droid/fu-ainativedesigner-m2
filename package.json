@@ -1,0 +1,40 @@
+{
+  "name": "playground-design-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playground Design System: a small coded design system for the Fired Up AI-Native Designer course, Module 2.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "storybook": "npm run tokens && storybook dev -p 6006",
+    "build-storybook": "npm run tokens && storybook build -o storybook-static",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run tokens && vitest run",
+    "parity": "node scripts/parity.mjs",
+    "build:test": "npm run tokens && node scripts/build-test-site.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^11.0.3",
+    "@storybook/addon-docs": "^11.0.3",
+    "@storybook/addon-mcp": "^11.0.3",
+    "@storybook/react-vite": "^11.0.3",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "jsdom": "^31.1.0",
+    "storybook": "^11.0.3",
+    "style-dictionary": "^5.8.0",
+    "typescript": "~5.9",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

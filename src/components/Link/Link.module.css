@@ -1,0 +1,21 @@
+.link {
+  color: var(--color-text-accent);
+  text-underline-offset: 2px;
+}
+
+.link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.inline {
+  font: inherit;
+}
+
+.standalone {
+  font: var(--typography-label-md);
+  text-decoration: none;
+}
+
+.standalone:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,92 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font: var(--typography-label-md);
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.button[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+.button:disabled {
+  opacity: 0.5;
+}
+
+.sm {
+  min-height: 32px;
+  padding: 0 var(--space-3);
+}
+
+.md {
+  min-height: 40px;
+  padding: 0 var(--space-4);
+}
+
+.lg {
+  min-height: 48px;
+  padding: 0 var(--space-6);
+  font: var(--typography-body-md);
+  font-weight: var(--font-weight-medium);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.primary {
+  background: var(--color-background-accent);
+  color: var(--color-text-on-accent);
+}
+
+.primary:hover:not([aria-disabled='true']) {
+  background: var(--color-background-accent-hover);
+}
+
+.secondary {
+  background: var(--color-background-default);
+  color: var(--color-text-default);
+  border-color: var(--color-border-strong);
+}
+
+.secondary:hover:not([aria-disabled='true']) {
+  background: var(--color-background-sunken);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--color-text-accent);
+}
+
+.ghost:hover:not([aria-disabled='true']) {
+  background: var(--color-background-accent-subtle);
+}
+
+.danger {
+  background: var(--color-background-danger);
+  color: var(--color-text-on-accent);
+}
+
+.danger:hover:not([aria-disabled='true']) {
+  background: var(--color-background-danger-hover);
+}
+
+.spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--radius-full);
+  animation: spin 700ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,41 @@
+.text {
+  margin: 0;
+}
+
+.sm {
+  font: var(--typography-body-sm);
+}
+
+.md {
+  font: var(--typography-body-md);
+}
+
+.lg {
+  font: var(--typography-body-lg);
+}
+
+.default {
+  color: var(--color-text-default);
+}
+
+.subtle {
+  color: var(--color-text-subtle);
+}
+
+.regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.medium {
+  font-weight: var(--font-weight-medium);
+}
+
+.semibold {
+  font-weight: var(--font-weight-semibold);
+}
+
+.clamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

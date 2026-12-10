@@ -1,0 +1,40 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.splitContainer {
+  container-type: inline-size;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: var(--split-columns);
+}
+
+.splitItem {
+  min-width: 0;
+}
+
+@container (max-width: 480px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid {
+  display: grid;
+}
+
+.page {
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
