@@ -1,12 +1,12 @@
 {
   "state": "low_confidence",
-  "evidence": { "level": "weak", "basis": "borrowing_history", "records_used": 1 },
+  "evidence": { "level": "weak", "basis": "borrowing_history", "records_used": 4 },
   "results": [
     {
       "id": "r4",
       "title": "Unterleuten",
       "author": "Juli Zeh",
-      "reason": "You borrowed one novel set in Brandenburg. That is not much to go on yet.",
+      "reason": "You might like this because you borrowed Über Menschen, also set in Brandenburg",
       "available_at": "Mittelpunktbibliothek Schöneberg"
     }
   ]

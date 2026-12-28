@@ -7,6 +7,8 @@ import { WAIT } from './waiting';
  * Each state is its own story. "Playground" has a state control and a delay control.
  */
 const meta = {
+  // In your copy, change this to your feature's name (for example 'Prototypes/Komoot').
+  // Two story files with the same title stop Storybook with "Duplicate stories with id".
   title: 'Prototypes/_template',
   component: Prototype,
   parameters: { layout: 'padded' },

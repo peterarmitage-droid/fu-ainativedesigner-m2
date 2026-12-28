@@ -6,21 +6,21 @@
       "id": "r1",
       "title": "Der Schwarm",
       "author": "Frank Schätzing",
-      "reason": "You borrowed four ocean thrillers this year and finished all of them within two weeks.",
+      "reason": "Because you borrowed Limit by Frank Schätzing and renewed it twice this year",
       "available_at": "Stadtbibliothek Pankow"
     },
     {
       "id": "r2",
       "title": "Die Vermessung der Welt",
       "author": "Daniel Kehlmann",
-      "reason": "Like the historical novels you rated highly, it follows real explorers with a dry sense of humor.",
+      "reason": "Because you borrowed Tyll, another historical novel by Daniel Kehlmann",
       "available_at": "Bezirkszentralbibliothek Friedrichshain"
     },
     {
       "id": "r3",
       "title": "Tschick",
       "author": "Wolfgang Herrndorf",
-      "reason": "Short, fast and set in Berlin, like the last three books you returned early.",
+      "reason": "Because you borrowed Bilder deiner großen Liebe, also by Wolfgang Herrndorf",
       "available_at": "Stadtbibliothek Pankow"
     }
   ]
