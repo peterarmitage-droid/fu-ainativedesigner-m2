@@ -38,7 +38,10 @@ export function Prototype({ state: initial, latencyMs = 2500, resolvesTo = 'high
   useEffect(() => {
     if (state !== 'waiting') return;
     if (phase === 'failed') setState('error');
-    if (phase === 'done') setState(target);
+    if (phase === 'done') {
+      setDismissed([]);
+      setState(target);
+    }
   }, [phase, state, target]);
 
   const ask = (to: typeof target = 'high_confidence') => {
@@ -64,6 +67,7 @@ export function Prototype({ state: initial, latencyMs = 2500, resolvesTo = 'high
             setToast({ text: 'Removed from your suggestions.', undo: () => setDismissed((d) => d.filter((x) => x !== r.id)) });
           }}
           onRefine={() => setState('cold_start')}
+          onLookAgain={() => ask('no_result')}
         />
       ) : null}
 
@@ -142,12 +146,14 @@ export function Prototype({ state: initial, latencyMs = 2500, resolvesTo = 'high
   );
 }
 
-function Results({ payload, dismissed, onReserve, onDismiss, onRefine }: {
+function Results({ payload, dismissed, onReserve, onDismiss, onRefine, onLookAgain }: {
   payload: Payload;
   dismissed: string[];
   onReserve: (r: Result) => void;
   onDismiss: (r: Result) => void;
   onRefine: () => void;
+  /** Runs when every suggestion is dismissed. This is the click route to the no-result state. */
+  onLookAgain: () => void;
 }) {
   const weak = payload.evidence.level === 'weak';
   const shown = payload.results.filter((r) => !dismissed.includes(r.id));
@@ -168,8 +174,9 @@ function Results({ payload, dismissed, onReserve, onDismiss, onRefine }: {
           </Stack>
         </Card>
       ))}
-      {shown.length === 0 && <Text tone="subtle">You've dismissed every suggestion. Tell us more to get new ones.</Text>}
+      {shown.length === 0 && <Text tone="subtle">You've dismissed every suggestion. Look again, or tell us more.</Text>}
       <Cluster gap="3">
+        {shown.length === 0 && <Button onClick={onLookAgain}>Look again</Button>}
         <Button variant={weak ? 'secondary' : 'ghost'} onClick={onRefine}>Tell us what you like</Button>
       </Cluster>
     </Stack>

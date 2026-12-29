@@ -25,6 +25,21 @@ Keep the extra `--`. Without it, npm ignores your folder name and builds the tem
 
 The site is written to `test-site/`. It only works from a web address, so a double-click on `index.html` shows a blank page: publish the folder first (for example with Netlify Drop). On the published site, `index.html?task=1` (or 2, 3) starts a task and `index.html` shows the task picker.
 
+## How to reach each state by clicking
+
+Every state has to be reachable in your prototype, so keep a route to each one when you change the flow.
+
+| State | Route in the template |
+|---|---|
+| High confidence | Task 1 starts here. Or cold start: pick two or three tastes, then "Show suggestions" |
+| Low confidence | Cold start: pick one taste, then "Show suggestions" |
+| No result | Press "Not for me" on every suggestion, then "Look again" |
+| Failure | Task 3: let the wait run to 15 seconds |
+| Cold start | Task 2 starts here. Or press "Tell us what you like" |
+| Waiting | Between any request and its answer |
+
+To let a reviewer open every state directly, give `tasks.config.json` one task per state, using the `start` values `high_confidence`, `low_confidence`, `no_result`, `error`, `cold_start` and `waiting` (with `"latencyMs": 16000`), then build the test site.
+
 ## Evidence rules in the example (VÖBB)
 
 | State | When |
